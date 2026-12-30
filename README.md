@@ -1,7 +1,7 @@
 # CLI-Online-Shopping-System-Application
 # Online Shopping System (Java CLI)
 
-A menu-driven shopping application. All data is stored in `ArrayList`s.
+A menu-driven shopping application. All data is stored in `ArrayList`s...
 
 ## Features
 - Register, login, update profile
