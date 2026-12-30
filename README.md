@@ -17,10 +17,10 @@ A menu-driven shopping application. All data is stored in `ArrayList`s...
 3. `src/`: the CLI application
 
 ## ER Diagram
-![ER diagram](docs/er-diagram.png)
+![ER diagram](er-diagram.png)
 
 ## Class Diagram
-![Class diagram](docs/class-diagram.png)
+![Class diagram](class-diagram.png)
 
 ## Run (JDK 17+)
 ```bash
